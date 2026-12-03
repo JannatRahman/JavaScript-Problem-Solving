@@ -27,4 +27,4 @@ function largestUsingIfElse(a, b, c) {
 };
 console.log(largest(3, 7, 5));
 console.log(largest(10, 4, 8));
-console.log(largest(2, 15, 20));  
+ 
