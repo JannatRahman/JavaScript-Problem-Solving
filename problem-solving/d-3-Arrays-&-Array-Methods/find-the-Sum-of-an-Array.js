@@ -18,7 +18,6 @@ console.log(sumArray([1, 2, 3, 4, 5]));
 function sumArray(arr){
   const result = arr.reduce
   ((acc, currentValue) => {
-
    acc += currentValue
    return acc;
   }, 0)
