@@ -17,7 +17,7 @@ console.log(removeDuplicates([1, 2, 2, 3, 3, 4]));
 function removeDuplicates(arr){
   const result = arr.filter((value, index) => {
     return arr.indexOf(value) === index;
-
+  
   })
   return result;
 }
