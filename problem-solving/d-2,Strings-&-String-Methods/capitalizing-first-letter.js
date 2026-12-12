@@ -14,4 +14,4 @@ function titleCase(str) {
 }
 
 console.log(titleCase("hello world"));
-// Output: Hello World
+

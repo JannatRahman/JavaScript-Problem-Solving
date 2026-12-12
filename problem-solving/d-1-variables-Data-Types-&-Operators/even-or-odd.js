@@ -9,8 +9,8 @@ function isEven(n) {
 }
 let result = isEven(4)
 
-// console.log(isEven(4))
-// console.log(isEven(7))
-// console.log(isEven(10))
-// console.log(isEven(19))
-// console.log(isEven(25))
+console.log(isEven(4))
+console.log(isEven(7))
+console.log(isEven(10))
+console.log(isEven(19))
+console.log(isEven(25))
